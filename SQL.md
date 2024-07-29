@@ -1,0 +1,1 @@
+Aquí se encuentra el archivo SQL de la base de datos que requiere la API.
